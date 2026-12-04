@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS5744 - Project 2</title>
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/bt.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bt-navbar sticky-top">
+  <a class="navbar-brand" href="index.html">CS5744 - Project 2</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#btNav" aria-controls="btNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="btNav">
+    <ul class="navbar-nav ml-auto d-lg-none"><li class="nav-item"><a class="nav-link" href="index.html">Introduction</a></li><li class="nav-item active"><a class="nav-link" href="testScope.html">Test Scope</a></li><li class="nav-item"><a class="nav-link" href="integrationPlan.html">Integration Plan</a></li><li class="nav-item"><a class="nav-link" href="testProcedures.html">Test Procedures</a></li><li class="nav-item"><a class="nav-link" href="validationTests.html">Validation Tests</a></li><li class="nav-item"><a class="nav-link" href="summary.html">Summary</a></li><li class="nav-item"><a class="nav-link" href="complete.html">Full Text</a></li></ul>
+    <span class="navbar-text ml-auto d-none d-lg-inline">Antonio Lee, Zannah Zeiw, Garrett Wright, Jeevan Shahi, Eric Oh</span>
+  </div>
+</nav>
+<div class="bt-stripe"></div><div class="bt-pagehead"><div class="container"><nav aria-label="breadcrumb"><ol class="breadcrumb bt-crumb"><li class="breadcrumb-item"><a href="index.html">TEMPO Test Plan</a></li><li class="breadcrumb-item active" aria-current="page">Test Scope</li></ol></nav><h1><span class="bt-secnum">2</span>Test Scope</h1></div></div><div class="container bt-main"><div class="row"><aside class="col-lg-3 d-none d-lg-block"><div class="bt-side-wrap"><div class="list-group bt-side"><a href="index.html" class="list-group-item list-group-item-action"><span class="bt-num">1</span>Introduction</a><a href="testScope.html" class="list-group-item list-group-item-action active"><span class="bt-num">2</span>Test Scope</a><a href="integrationPlan.html" class="list-group-item list-group-item-action"><span class="bt-num">3</span>Integration Plan</a><a href="testProcedures.html" class="list-group-item list-group-item-action"><span class="bt-num">4</span>Test Procedures</a><a href="validationTests.html" class="list-group-item list-group-item-action"><span class="bt-num">5</span>Validation Tests</a><a href="summary.html" class="list-group-item list-group-item-action"><span class="bt-num">6</span>Summary</a><a href="complete.html" class="list-group-item list-group-item-action bt-full">Full Text</a></div></div></aside><main class="col-lg-9"><div class="card bt-card mb-4"><div class="card-body"><p>This section describes what our tests will cover. We look at what TEMPO should do, how well it should do it, and how its parts are expected to work together.</p></div></div>
+<div class="card bt-card mb-4" id="2-1-functional-characteristics"><div class="card-header"><h5 class="mb-0">2.1 Functional Characteristics</h5></div><div class="card-body"><p>We plan to cover all 20 of the TEMPO functional requirements. We grouped them the same way Group 03 did.</p><p class="bt-tcap">Table 2-1. Functional requirement groups.</p><div class="table-responsive">
+<table class="table table-striped table-hover table-sm bt-table ">
+<thead><tr><th>Group</th><th>Requirements</th><th>What we test</th></tr></thead>
+<tbody>
+<tr><td class="font-weight-bold text-nowrap">Activities and goals</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-01</a> to <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-08</a>, <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-19</a>, <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-20</a></td><td>Users can create, rename, suspend, resume, archive, restore, and delete activities. They can also set a daily or weekly goal and change it later, and the old goal versions should stay on record.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Time recording</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-09</a> to <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-13</a></td><td>Users can add, edit, and delete time records, and they can see the full history of records for an activity.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Progress and reports</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-14</a> to <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">FR-18</a></td><td>The system totals time by day or week and compares it with the goal. It also draws charts, gives totals and averages for a date range, and projects future time. All of these results should update whenever a record changes.</td></tr>
+</tbody>
+</table>
+</div></div></div>
+<div class="card bt-card mb-4" id="2-2-nonfunctional-characteristics"><div class="card-header"><h5 class="mb-0">2.2 Nonfunctional Characteristics</h5></div><div class="card-body"><p class="bt-tcap">Table 2-2. Nonfunctional characteristics.</p><div class="table-responsive">
+<table class="table table-striped table-hover table-sm bt-table ">
+<thead><tr><th>Characteristic</th><th>Requirements</th><th>What we test</th></tr></thead>
+<tbody>
+<tr><td class="font-weight-bold text-nowrap">Performance</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-06</a></td><td>We will check how fast saving and viewing progress are when the system holds a large amount of data.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Data persistence</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-01</a></td><td>Saved data should still be there after a user closes TEMPO and comes back.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Consistent calculations</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-02</a></td><td>Goal comparisons, totals, averages, and charts should all use the same units and the same day and week boundaries.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Report content</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-05</a></td><td>Each progress report should include all of the information that the requirement lists.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Privacy</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-07</a></td><td>A user should only be able to see their own data.</td></tr>
+<tr><td class="font-weight-bold text-nowrap">Usability and accessibility</td><td><a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-03</a>, <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/index.html">NFR-04</a></td><td>New users should be able to finish the main tasks on their own, and those tasks should also work from the keyboard.</td></tr>
+</tbody>
+</table>
+</div></div></div>
+<div class="card bt-card mb-4" id="2-3-internal-design-characteristics"><div class="card-header"><h5 class="mb-0">2.3 Internal Design Characteristics</h5></div><div class="card-body"><p>Group 03 used a three-layer design with Presentation, Application Logic, and Data Persistence layers. Much of our integration testing focuses on the points where these layers and their components connect.</p><ul class="bt-list"><li>The Goal Manager (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-30</a>) and the storage it uses for activities and goals.</li><li>The Time Logging Service (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-04</a>) and the Time Entry Repository (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-05</a>).</li><li>The Analytics Service (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-50</a>) and the calculators it coordinates (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-51</a> to <a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-55</a>).</li><li>The Change Listener (<a href="https://tumwikirize.github.io/Project_1_Group_03_TEMPO/architecture.html">C-56</a>), which should tell the Analytics Service to refresh reports when goals or time records change.</li></ul><p>We also want to confirm two design choices. Changing a goal should create a new version instead of overwriting the old one, and reports should always be calculated from the saved records.</p></div></div>
+<div class="card bt-card mb-4" id="2-4-out-of-scope"><div class="card-header"><h5 class="mb-0">2.4 Out of Scope</h5></div><div class="card-body"><p>We are not testing individual components on their own, since that is unit testing. The web browser and the storage platform sit outside TEMPO, so they are not tested here either. The plan also leaves out the schedule, resources, test data, expected results, and actual outcomes.</p></div></div>
+<nav aria-label="Page navigation"><ul class="pagination justify-content-between bt-pager"><li class="page-item"><a class="page-link" href="index.html">&larr; Introduction</a></li><li class="page-item"><a class="page-link" href="integrationPlan.html">Integration Plan &rarr;</a></li></ul></nav></main></div></div><footer class="bt-footer"><div class="container"><div class="row"><div class="col-md-6">TEMPO Test Plan</div><div class="col-md-6 text-md-right">Antonio Lee, Zannah Zeiw, Garrett Wright, Jeevan Shahi, Eric Oh</div></div></div></footer>
+<script src="js/vendor/jquery.slim.min.js"></script>
+<script src="js/vendor/popper.min.js"></script>
+<script src="js/vendor/bootstrap.min.js"></script>
+</body>
+</html>
